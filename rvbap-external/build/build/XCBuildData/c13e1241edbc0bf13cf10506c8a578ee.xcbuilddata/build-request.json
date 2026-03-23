@@ -1,0 +1,62 @@
+{
+  "buildCommand" : {
+    "command" : "prepareForIndexing",
+    "enableIndexBuildArena" : false,
+    "targets" : null
+  },
+  "configuredTargets" : [
+    {
+      "guid" : "e59b4d7ad88364a8663508c41337257ea122b4e7a01674f5e3c0827a6cd2b46c"
+    },
+    {
+      "guid" : "e59b4d7ad88364a8663508c41337257e8ef6df46ac0777378eb90e6eee4d28e7"
+    },
+    {
+      "guid" : "e59b4d7ad88364a8663508c41337257eba3e08ce7b5c0377becf1d1ebf7cf202"
+    }
+  ],
+  "containerPath" : "/Users/production/Documents/rvbap-external/build/rvbap.xcodeproj",
+  "continueBuildingAfterErrors" : true,
+  "enableIndexBuildArena" : false,
+  "hideShellScriptEnvironment" : false,
+  "parameters" : {
+    "action" : "build",
+    "activeArchitecture" : "arm64",
+    "activeRunDestination" : {
+      "disableOnlyActiveArch" : false,
+      "platform" : "macosx",
+      "sdk" : "macosx13.3",
+      "sdkVariant" : "macos",
+      "supportedArchitectures" : [
+        "arm64e",
+        "arm64",
+        "x86_64"
+      ],
+      "targetArchitecture" : "arm64"
+    },
+    "arenaInfo" : {
+      "buildIntermediatesPath" : "",
+      "buildProductsPath" : "",
+      "derivedDataPath" : "/Users/production/Library/Developer/Xcode/DerivedData",
+      "indexDataStoreFolderPath" : "/Users/production/Library/Developer/Xcode/DerivedData/rvbap-ddfzqirrvvlcnugxkieufrfyrfbh/Index.noindex/DataStore",
+      "indexEnableDataStore" : true,
+      "indexPCHPath" : "/Users/production/Library/Developer/Xcode/DerivedData/rvbap-ddfzqirrvvlcnugxkieufrfyrfbh/Index.noindex/PrecompiledHeaders",
+      "pchPath" : ""
+    },
+    "configurationName" : "Debug",
+    "overrides" : {
+      "synthesized" : {
+        "table" : {
+          "ENABLE_PREVIEWS" : "NO"
+        }
+      }
+    }
+  },
+  "qos" : "default",
+  "schemeCommand" : "launch",
+  "showNonLoggedProgress" : true,
+  "useDryRun" : true,
+  "useImplicitDependencies" : true,
+  "useLegacyBuildLocations" : false,
+  "useParallelTargets" : true
+}
